@@ -1,0 +1,22 @@
+{
+  "discord": {
+    "release": "{title}",
+    "style": "github",
+    "color": "#DD9EAE"
+  },
+  "updates": [
+    {
+      "tag": "2026-12-01",
+      "date": "2026-12-01",
+      "title": "Mise à jour : téléphone, voix et HUD",
+      "items": [
+        "Le téléphone s'étoffe : Snapmatic permet de republier et d'enregistrer les publications, Bleeter garde vos signets et partage un bleet en message privé, et Peekaboo ouvre sa carte en plein écran avec les Mémoji de vos amis",
+        "Nouvelle appli Clout : un fil plein écran où les photos défilent comme des clips, avec j'aime, commentaires, abonnements et messages privés",
+        "La voix arrive sur le serveur : F11 pour chuchoter, parler ou crier, et un petit micro dans le HUD montre le mode choisi et passe en rose quand vous parlez",
+        "Les appels passent pour de vrai : votre interlocuteur s'entend comme au téléphone où qu'il soit, et le haut-parleur fait profiter les gens autour",
+        "Une voix plus vivante : étouffée dans une voiture fermée ou sous l'eau, coupée quand votre perso est inconscient, et les lèvres bougent quand vous parlez",
+        "Un téléphone plus solide : codes et mots de passe protégés contre les essais à répétition, notes gardées même si vous fermez vite, minuteurs fiables"
+      ]
+    }
+  ]
+}
